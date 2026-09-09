@@ -29,7 +29,7 @@ N_BITS = 18                  # bits desconocidos de la clave (espacio = 2^N_BITS
 KEY_VERDADERA = b"12345678"  # de aqui salen los bits fijos
 BLOQUE = b"Hola sap"         # plaintext conocido (8 bytes)
 REPETICIONES = 3             # el enunciado pide al menos 3
-WORKERS = [1]   # configuraciones a medir
+WORKERS = [1, 2, 4, 8, 16]   # configuraciones a medir
 CHUNK_PARADA = 4096          # cada cuantos candidatos se consulta el Event
 
 # Colocamos la clave verdadera en la ULTIMA posicion del espacio.
