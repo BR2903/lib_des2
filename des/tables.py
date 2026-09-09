@@ -1,3 +1,17 @@
+"""Tablas del estandar DES, transcritas de FIPS PUB 46-3.
+
+Todas estan en BASE 1: la posicion 1 es el bit mas significativo. La funcion
+permutar de core.py resta 1 al indexar.
+
+IP / IP_INV   permutacion inicial y su inversa (64 -> 64)
+E             expansion de la funcion f (32 -> 48; repite posiciones)
+P             permutacion de la funcion f (32 -> 32)
+PC1           descarta los 8 bits de paridad de la clave (64 -> 56)
+PC2           selecciona la subkey de cada ronda (56 -> 48)
+SHIFTS        rotaciones a la izquierda por ronda
+SBOXES        las 8 cajas de sustitucion; unico elemento NO LINEAL de DES
+"""
+
 IP = [
     58, 50, 42, 34, 26, 18, 10, 2,
     60, 52, 44, 36, 28, 20, 12, 4,

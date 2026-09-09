@@ -1,0 +1,32 @@
+{
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "nucleos_fisicos": 8,
+  "nucleos_logicos": 16,
+  "n_bits": 18,
+  "espacio": 262144,
+  "repeticiones": 3,
+  "plaintext": "486f6c6120736170",
+  "ciphertext": "185b5b9ca1202e83",
+  "key_real": "31323234343efefe",
+  "posicion_clave": 262143,
+  "resultados": [
+    {
+      "workers": 1,
+      "tiempo_prom": 114.14685223333072,
+      "tiempo_min": 113.20565540000098,
+      "tiempos": [
+        113.20565540000098,
+        113.99086010002065,
+        115.24404119997052
+      ],
+      "probados": 262144,
+      "throughput": 2296.5504074010228,
+      "clave": 262143,
+      "speedup": 1.0,
+      "eficiencia": 1.0
+    }
+  ],
+  "throughput_max": 2296.5504074010228,
+  "extrapolacion_2_56_s": 31376447826144.0,
+  "extrapolacion_2_55_s": 15688223913072.0
+}
